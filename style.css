@@ -1,0 +1,326 @@
+body{
+  background: linear-gradient(135deg, #220f4b 0%, #6a2cfa 100%);
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+  background:linear-gradient(135deg, #1c1036 0%, #6a2cfa 100%) ;
+  border-radius: 3rem;
+  width: fit-content;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-link {
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  color: rgba(255, 255, 255, 0.9);
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255, 79, 207, 0.3), rgba(177, 82, 255, 0.3));
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.nav-link:hover {
+  color: white;
+  transform: translateY(-2px);
+}
+
+.nav-link:hover::before {
+  opacity: 1;
+}
+
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+#CONTACT{
+    border: 2px solid black;
+}
+.contact-container {
+  background: black;
+  padding: 30px 40px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 500px;
+}
+
+.contact-container h2 {
+  text-align: center;
+  color: #05a728; /* Anime-inspired pink */
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  resize: none;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  background: #05a728;
+  color: white;
+  font-size: 1em;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #05a728;
+}
+.anime-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.anime-card.hidden {
+  display: none;
+}
+.anime-card {
+  background:  linear-gradient(135deg, #3A0CA3 0%, #3d2274 100%);
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.anime-card:hover {
+  transform: translateY(-0.5rem) scale(1.02);
+  box-shadow: 0 15px 40px -5px rgba(0, 0, 0, 0.4);
+}
+.anime-card:hover::before {
+  opacity: 1;
+}
+.anime-card img {
+  width: 100%;
+  height: auto;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+.anime-card h3 {
+  margin: 15px 0;
+  color: #333;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn.play {
+  background-color: #ff4fcf;
+  color: white;
+}
+
+.btn.play:hover {
+  background-color: #e044b6;
+}
+
+.btn.download {
+  background-color: #4faaff;
+  color: white;
+}
+
+.btn.download:hover {
+  background-color: #3595e0;
+}
+.heart-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--glass);
+  backdrop-filter: blur(5px);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: none;
+  color: white;
+  cursor: pointer;
+  z-index: 3;
+  transition: all 0.3s;
+}
+
+.heart-btn:hover {
+  background: rgba(255, 79, 207, 0.3);
+  color: var(--secondary);
+}
+
+.heart-btn.active {
+  color: #ff1a1a;
+  background: rgba(255, 26, 26, 0.2);
+}
+
+.anime-card {
+  position: relative; /* Required for heart positioning */
+}
+    .anime-item {
+      background-color: #2a2a2a;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .anime-item img {
+      width: 50px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    .anime-title {
+      font-weight: bold;
+    }
+     /* NEW: Search Bar Styles */
+ .search-container {
+  position: left;
+  width: min(100%, 32rem);
+  margin: 2rem auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 1rem 1.5rem 1rem 3.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3rem;
+  background: var(--glass);
+  color: white;
+  transition: all 0.3s;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.search-icon {
+  position: absolute;
+  left: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.7);
+  pointer-events: none;
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background: rgba(15, 5, 36, 0.85);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+ /* Logo Container */
+.anime-logo {
+  display: inline-block;
+  position: fixed;
+  margin: 0 auto;
+}
+
+
+
+
+
+        /* Text Elements */
+        .logo-text-anime {
+            font: bold 36px 'Arial Black', sans-serif;
+            color: white;
+            text-shadow: 
+                0 0 10px #00F7FF,
+                0 0 20px #0066FF,
+                2px 2px 0 #000;
+            letter-spacing: 2px;
+            margin-bottom: -5px;
+        }
+
+        .logo-text-paradise {
+            font: italic 40px 'Brush Script MT', cursive;
+            color: #FFD700;
+            text-shadow: 
+                0 0 8px #FF8C00,
+                1px 1px 0 #000;
+        }
+
+        /* Decorative Elements */
+        .logo-cloud {
+            position: absolute;
+            font-size: 24px;
+            opacity: 0.7;
+        }
+        @keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: white;
+  background: linear-gradient(135deg, rgba(255, 79, 207, 0.3), rgba(177, 82, 255, 0.3));
+  font-size: 0.9rem;
+}
+
+
+    
+    
